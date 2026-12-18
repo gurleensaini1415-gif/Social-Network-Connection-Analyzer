@@ -103,21 +103,27 @@ empty networks, and a larger network containing
 INDIVIDUAL CONTRIBUTIONS
 
 Gurleen Kaur:
-- Contributed to initial C++ program development.
-- Debugged the program and improved input validation and error handling.
-- Compiled and tested the final C++ program.
-- Verified all 45 automated test results.
-- Tested BFS, DFS, and network edge cases.
-- Captured screenshots and documented results.
-- Updated README documentation.
-- GitHub repository management.
-- Final report corrections and formatting.
-- Final presentation and program demonstration.
+- Developed the initial program structure and main menu.
+- Implemented adding users and displaying registered users.
+- Organized basic prompts and output messages.
+- Participated in debugging and input validation improvements.
+- Compiled and manually tested the final C++ program.
+- Tested BFS, DFS, mutual friends, and network edge cases.
+- Ran and verified all 45 automated tests.
+- Captured screenshots and documented final program outputs.
+- Created and managed the GitHub repository.
+- Prepared and updated README documentation.
+- Revised and formatted the final project report.
+- Responsible for the PowerPoint presentation, program demonstration, and video recording.
 
 Nada Alaloul:
-- Developed and implemented the main C++ program.
-- Implemented data structures and network features.
-- Developed BFS and DFS algorithms.
-- Improved user and friendship management.
-- Developed the automated testing program.
-- Prepared the initial final project report.
+- Developed and improved the main network functionality.
+- Implemented data structures, BFS, DFS, and mutual friend searches.
+- Implemented individual user search and friend list display.
+- Improved friendship management and duplicate prevention.
+- Improved input validation, error handling, and output formatting.
+- Removed unnecessary debug messages.
+- Developed automated tests and tested larger networks.
+- Verified program functionality and captured sample outputs.
+- Prepared the initial final project report and documented the development process.
+
